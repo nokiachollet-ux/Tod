@@ -258,6 +258,8 @@ img.is-broken { opacity: 0 !important; }
 .about__visual { position: relative; }
 .about__img { aspect-ratio: 4 / 5; border-radius: var(--radius-xl); overflow: hidden; }
 .about__img img { width: 100%; height: 120%; object-fit: cover; margin-top: -10%; }
+.about__img--wide { aspect-ratio: 4 / 3; }
+.about__img--wide img { height: 100%; margin-top: 0; }
 .about__badge {
   position: absolute; right: -28px; bottom: 48px;
   display: flex; align-items: center; gap: 16px;
@@ -375,8 +377,26 @@ img.is-broken { opacity: 0 !important; }
 .service-details { padding-top: clamp(64px, 8vw, 100px); }
 .service-detail { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(40px, 7vw, 110px); align-items: center; scroll-margin-top: 110px; }
 .service-detail + .service-detail { margin-top: clamp(96px, 11vw, 150px); }
-.service-detail--reverse .service-detail__img { order: 2; }
-.service-detail__img { aspect-ratio: 5 / 4.2; border-radius: var(--radius-xl); overflow: hidden; }
+.service-detail--reverse .service-detail__visual { order: 2; }
+.service-detail__visual { position: relative; }
+.service-detail__img { position: relative; margin: 0; aspect-ratio: 5 / 4.2; border-radius: var(--radius-xl); overflow: hidden; }
+.img-focus-roof { object-position: 50% 42%; }
+.ba-tag {
+  position: absolute; top: 18px; left: 18px; z-index: 1;
+  padding: 7px 14px; border-radius: 999px;
+  background: var(--navy); color: var(--white);
+  font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; line-height: 1;
+}
+.ba-tag--after { background: var(--terracotta-600); }
+.ba-inset {
+  position: absolute; right: -32px; bottom: -40px; z-index: 2; width: 44%; margin: 0;
+  aspect-ratio: 4 / 3; border: 6px solid var(--white); border-radius: var(--radius-lg);
+  overflow: hidden; background: var(--white); box-shadow: var(--shadow-lg);
+}
+.service-detail__visual--portrait .ba-inset { width: 32%; aspect-ratio: 3 / 4; }
+.service-detail--reverse .ba-inset { right: auto; left: -32px; }
+.ba-inset img { width: 100%; height: 100%; object-fit: cover; border-radius: calc(var(--radius-lg) - 6px); }
+.ba-inset .ba-tag { top: 10px; left: 10px; padding: 6px 11px; font-size: 11px; }
 .service-detail__img img { width: 100%; height: 120%; object-fit: cover; margin-top: -10%; }
 .service-detail__num { font-family: var(--font-title); font-weight: 800; font-size: 15px; letter-spacing: .14em; color: var(--terracotta-600); margin-bottom: 14px; }
 .service-detail__num::after { content: ""; display: inline-block; width: 48px; height: 2px; background: var(--terracotta); vertical-align: middle; margin-left: 14px; }
@@ -512,8 +532,10 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md)
   .process__list { grid-template-columns: repeat(2, 1fr); row-gap: 48px; }
   .process__line { display: none; }
   .service-detail, .faq__grid, .contact-box { grid-template-columns: 1fr; }
-  .service-detail--reverse .service-detail__img { order: 0; }
-  .service-detail__img, .services__grid { max-width: 640px; width: 100%; margin-inline: auto; }
+  .service-detail--reverse .service-detail__visual { order: 0; }
+  .service-detail__visual, .services__grid { max-width: 640px; width: 100%; margin-inline: auto; }
+  .service-detail__visual:has(.ba-inset) { margin-bottom: 40px; }
+  .ba-inset, .service-detail--reverse .ba-inset { right: 16px; left: auto; bottom: -40px; }
   .services__grid { grid-template-columns: 1fr; }
   .service-card__media { aspect-ratio: 16 / 9; }
   .about--page .about__visual { order: -1; margin-inline: auto; }
@@ -571,6 +593,10 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md)
   .hero__actions .btn { flex: 1 1 100%; }
   .guarantees__grid { grid-template-columns: 1fr; }
   .town text { font-size: 15px; }
+  .ba-inset { border-width: 4px; bottom: -32px; }
+  .ba-inset img { border-radius: calc(var(--radius-lg) - 4px); }
+  .ba-tag { top: 12px; left: 12px; padding: 6px 11px; font-size: 11px; }
+  .ba-inset .ba-tag { top: 6px; left: 6px; padding: 5px 9px; font-size: 10px; }
 }
 
 @media (max-width: 400px) {

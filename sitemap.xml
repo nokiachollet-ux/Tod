@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tfrenov64.fr/</loc></url>
-  <url><loc>https://tfrenov64.fr/a-propos.html</loc></url>
-  <url><loc>https://tfrenov64.fr/services.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tfrenov64.fr/</loc>
+    <image:image><image:loc>https://tfrenov64.fr/images/toiture-tuiles-anthracite-lucarnes-apres-renovation-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://tfrenov64.fr/images/facade-enduit-apres-ravalement-volets-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://tfrenov64.fr/images/couvreur-reparation-toiture-tuiles-garage-1433.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tfrenov64.fr/a-propos.html</loc>
+    <image:image><image:loc>https://tfrenov64.fr/images/camionnette-tf-renov64-chantier-toiture-550.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://tfrenov64.fr/services.html</loc>
+    <image:image><image:loc>https://tfrenov64.fr/images/toiture-tuiles-anthracite-lucarnes-apres-renovation-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://tfrenov64.fr/images/toiture-tuiles-avant-renovation-couvreur-480.webp</image:loc></image:image>
+    <image:image><image:loc>https://tfrenov64.fr/images/facade-enduit-apres-ravalement-volets-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://tfrenov64.fr/images/facade-pendant-ravalement-encadrements-640.webp</image:loc></image:image>
+  </url>
   <url><loc>https://tfrenov64.fr/contact.html</loc></url>
 </urlset>
