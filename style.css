@@ -1,3 +1,6 @@
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("fonts/montserrat-latin.woff2") format("woff2"); }
+
 :root {
   --navy: #1F2A44;
   --navy-900: #161E33;
@@ -49,7 +52,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 ul, ol { list-style: none; margin: 0; padding: 0; }
 h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 700; color: var(--navy); margin: 0; line-height: 1.12; letter-spacing: -.02em; }
@@ -345,7 +348,7 @@ img.is-broken { opacity: 0 !important; }
 .footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 48px; padding-bottom: 64px; }
 .logo--light { color: var(--white); margin-bottom: 22px; }
 .footer__brand p { max-width: 320px; }
-.footer h4 { color: var(--white); font-size: 15px; margin-bottom: 20px; letter-spacing: 0; }
+.footer__title { color: var(--white); font-size: 15px; margin-bottom: 20px; letter-spacing: 0; }
 .footer ul { display: grid; gap: 2px; }
 .footer li a, .footer__bottom a { display: inline-block; padding-block: 8px; }
 .footer li:not(:has(a)) { padding-block: 8px; }
@@ -574,7 +577,7 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md)
   .footer__brand, .footer__contact { grid-column: 1 / -1; }
   .footer__brand p { margin: 0; }
   .logo--light { margin-bottom: 14px; }
-  .footer h4 { margin-bottom: 12px; }
+  .footer__title { margin-bottom: 12px; }
   .footer__contact ul { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 2px 20px; }
   .footer__contact a { white-space: nowrap; }
   .footer__bottom { padding-block: 20px; }
@@ -596,7 +599,8 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md)
   .hero__actions .btn { flex: 1 1 100%; }
   .guarantees__grid { grid-template-columns: 1fr; }
   .town text { font-size: 15px; }
-  .ba-inset { border-width: 4px; bottom: -32px; }
+  .ba-inset { width: 50%; border-width: 4px; bottom: -32px; }
+  .service-detail__visual--portrait .ba-inset { width: 38%; }
   .ba-inset img { border-radius: calc(var(--radius-lg) - 4px); }
   .ba-tag { top: 12px; left: 12px; padding: 6px 11px; font-size: 11px; }
   .ba-inset .ba-tag { top: 6px; left: 6px; padding: 5px 9px; font-size: 10px; }

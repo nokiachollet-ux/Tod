@@ -23,10 +23,9 @@
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.innerHeight <= 1600) document.documentElement.classList.add('anim');
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261209">
+  <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261209-2">
 </head>
 <body class="page-about">
 
@@ -45,7 +44,7 @@
 
     <nav class="nav" aria-label="Navigation principale">
       <div class="container nav__inner">
-        <a href="index.html" class="logo" aria-label="TF Renov64, retour à l'accueil">
+        <a href="./" class="logo" aria-label="TF Renov64, retour à l'accueil">
           <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
             <path d="M4 22 20 8l16 14" />
             <path d="M10 18v14h20V18" />
@@ -55,7 +54,7 @@
         </a>
 
         <ul class="nav__links" id="nav-links">
-          <li><a href="index.html">Accueil</a></li>
+          <li><a href="./">Accueil</a></li>
           <li><a href="a-propos.html" class="is-active" aria-current="page">À propos</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -92,7 +91,7 @@
       <div class="hero__overlay" aria-hidden="true"></div>
       <div class="container hero__content">
         <nav class="breadcrumb hero__eyebrow" aria-label="Fil d'Ariane">
-          <a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">À propos</span>
+          <a href="./">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">À propos</span>
         </nav>
         <h1 class="hero__title">
           <span class="eyebrow eyebrow--light hero__kicker"><span class="eyebrow__dot"></span>Artisan du bâtiment à Orthez</span>
@@ -166,8 +165,8 @@
 
       <section class="contact cta-band">
         <div class="contact__bg" data-parallax>
-          <img src="https://images.pexels.com/photos/5259822/pexels-photo-5259822.jpeg?auto=compress&cs=tinysrgb&w=2000"
-             srcset="https://images.pexels.com/photos/5259822/pexels-photo-5259822.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/5259822/pexels-photo-5259822.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w, https://images.pexels.com/photos/5259822/pexels-photo-5259822.jpeg?auto=compress&cs=tinysrgb&w=2000 2000w"
+          <img src="images/stock/toit-ardoise-lucarnes-2200.webp"
+             srcset="images/stock/toit-ardoise-lucarnes-800.webp 800w, images/stock/toit-ardoise-lucarnes-1400.webp 1400w, images/stock/toit-ardoise-lucarnes-2200.webp 2200w"
              sizes="100vw" alt="" loading="lazy">
         </div>
         <div class="container cta-band__inner">
@@ -192,23 +191,23 @@
   <footer class="footer">
     <div class="container footer__grid">
       <div class="footer__brand">
-        <a href="index.html" class="logo logo--light">
+        <a href="./" class="logo logo--light">
           <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 22 20 8l16 14" /><path d="M10 18v14h20V18" /><path d="M28 12V7h4v8.5" /></svg>
           <span class="logo__text">TF Renov64<small>Rénovation · Construction</small></span>
         </a>
         <p>Rénovation et construction à Orthez. Toiture, maçonnerie et intérieur, dans le 64, le 40 et le 65.</p>
       </div>
       <div>
-        <h4>Navigation</h4>
+        <h2 class="footer__title">Navigation</h2>
         <ul>
-          <li><a href="index.html">Accueil</a></li>
+          <li><a href="./">Accueil</a></li>
           <li><a href="a-propos.html">À propos</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h2 class="footer__title">Services</h2>
         <ul>
           <li><a href="services.html#toiture">Toiture</a></li>
           <li><a href="services.html#maconnerie">Maçonnerie &amp; façades</a></li>
@@ -216,7 +215,7 @@
         </ul>
       </div>
       <div class="footer__contact">
-        <h4>Contact</h4>
+        <h2 class="footer__title">Contact</h2>
         <ul>
           <li><a href="tel:+33656793465">Mobile : 06 56 79 34 65</a></li>
           <li><a href="tel:+33951055738">Fixe : 09 51 05 57 38</a></li>
@@ -240,6 +239,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="script.js?v=20261209"></script>
+  <script src="script.js?v=20261209-2"></script>
 </body>
 </html>
