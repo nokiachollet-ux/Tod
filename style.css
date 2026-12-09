@@ -406,6 +406,7 @@ img.is-broken { opacity: 0 !important; }
 .checklist--detail span { display: block; margin-top: 2px; font-weight: 400; font-size: 15px; color: var(--muted); }
 
 .faq__grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 6vw, 90px); align-items: start; }
+.faq .section-title { font-size: clamp(2rem, 3.3vw, 2.75rem); text-wrap: balance; }
 .faq .section-intro a { color: var(--terracotta-600); font-weight: 600; }
 .faq__list { border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
