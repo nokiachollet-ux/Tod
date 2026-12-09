@@ -540,6 +540,9 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md)
   .service-card__media { aspect-ratio: 16 / 9; }
   .about--page .about__visual { order: -1; margin-inline: auto; }
   .about--page .about__badge { left: 16px; }
+  .about--page .about__visual:has(.about__img--wide) { margin-bottom: 36px; }
+  .about--page .about__visual:has(.about__img--wide) .about__badge { bottom: -36px; padding: 14px 18px; gap: 12px; }
+  .about--page .about__visual:has(.about__img--wide) .about__badge strong { font-size: 38px; }
 }
 
 @media (max-width: 768px) {
